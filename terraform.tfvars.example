@@ -1,0 +1,9 @@
+gcp_project_id    = ""
+gcp_region        = ""
+gcp_zone          = ""
+vpc_name          = ""
+subnet_name       = ""
+instance_name     = ""
+instance_type     = ""
+image_os          = ""
+ssh_source_ranges = [""]
